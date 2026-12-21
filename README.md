@@ -86,7 +86,7 @@ This talk motivates me to continue learning, adapt to technological changes and 
 
 ## 📥 Download Full Newsletter
 
-\<p align="center">   \<a href="Newsletter/Industry_Talk_Newsletter.pdf">     \<img src="[https://img.shields.io/badge/VIEW%20FULL%20NEWSLETTER-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white](https://img.shields.io/badge/VIEW%20FULL%20NEWSLETTER-PDF-red?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="Newsletter/Industry_Talk_Newsletter.pdf">     \<img src="[[https://img.shields.io/badge/VIEW%20FULL%20NEWSLETTER-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white](https://img.shields.io/badge/VIEW%20FULL%20NEWSLETTER-PDF-red?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white](https://github.com/mp9r6m7cfz-dev/Assignment-4/blob/38b7792b90b12a868f3813d6ec6ef72acc8baf62/Assignment%204(Group%204%20Milo%20Gang).pdf))" />   \</a> \</p>
 
 \<p align="center">   \<i>Click the button above to view the complete newsletter.\</i> \</p>
 
