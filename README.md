@@ -4,7 +4,7 @@
 ### The Changing Job Market: Preparing for the Future of AI
 
 <p align="center">
-  <img src="Images/AI-and-Future-of-Work.png" width="100%" alt="AI and Future of Work">
+  <img src=""C:\Users\spohy\Downloads\Telegram Desktop\photo_2026-12-21_21-31-18.jpg"" width="100%" alt="AI and Future of Work">
 </p>
 
 ## 📌 Project Overview
@@ -44,7 +44,7 @@ AI is not only a challenge but also an opportunity to improve our abilities, inc
 
 The completed two-page newsletter is available below:
 
-[📥 )
+[📥https://github.com/mp9r6m7cfz-dev/Assignment-4/blob/2ba7da2e3ee667cc1c8557b8335d16fecbd65f8e/Assignment%204(Group%204%20Milo%20Gang).pdf )
 
 ## 🛠️ Skills Developed
 
