@@ -3,7 +3,7 @@
 \<h3 align="center">The Changing Job Market: Preparing for the Future of AI\</h3>
 
 <p align="center">
-  <img src="Images/Industrial-Talk-4.0.jpg" width="85%" alt="Newsletter Page 1">
+  <img src="Images/Industrial-talk-4.0.jpg" width="85%" alt="Newsletter Page 1">
 </p>
 
 \<p align="center">   \<b>📚 Technology and Information System (TIS)\</b>\<br>   Universiti Teknologi Malaysia (UTM) \</p>
