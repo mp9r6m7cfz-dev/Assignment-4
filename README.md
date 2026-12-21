@@ -1,14 +1,10 @@
 # 🚀 FUTURE CAREER FOR CS/IT GRADUATES
 
-\<h3 align="center">The Changing Job Market: Preparing for the Future of AI\</h3>
 
 <p align="center">
   <img src="Images/Industrial-talk-4.0.jpg" width="85%" alt="Newsletter Page 1">
 </p>
 
-\<p align="center">   \<b>📚 Technology and Information System (TIS)\</b>\<br>   Universiti Teknologi Malaysia (UTM) \</p>
-
----
 
 ## 📌 About This Project
 
@@ -24,7 +20,7 @@ The newsletter highlights the importance of adapting to technological changes, d
 | :------------------ | :------------------------------------------- |
 | **Course**          | SECP1513 – Technology and Information System |
 | **Assignment**      | Assignment 4: Newsletter on Industry Talk    |
-| **Group**           | Meet Talk (Group 2)                          |
+| **Group**           | Milo Gang (Group 4)                          |
 | **Event**           | TIS Webinar – Industry Talk 4.0              |
 | **Speaker**         | Ts. Nor Faiz bin Muhammad Nor                |
 | **Talk Title**      | Future Career for CS/IT Graduates            |
