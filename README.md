@@ -2,7 +2,9 @@
 
 \<h3 align="center">The Changing Job Market: Preparing for the Future of AI\</h3>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/SECP1513-Technology%20%26%20Information%20System-blue?style=for-the-badge](https://img.shields.io/badge/SECP1513-Technology%20%26%20Information%20System-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Assignment-04-purple?style=for-the-badge](https://img.shields.io/badge/Assignment-04-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Topic-Artificial%20Intelligence-00A896?style=for-the-badge](https://img.shields.io/badge/Topic-Artificial%20Intelligence-00A896?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="Images/Newsletter-Page-1.png" width="85%" alt="Newsletter Page 1">
+</p>
 
 \<p align="center">   \<b>📚 Technology and Information System (TIS)\</b>\<br>   Universiti Teknologi Malaysia (UTM) \</p>
 
