@@ -36,12 +36,14 @@ Explore the two pages of the newsletter below.
 ### 📄 Page 1
 
 <p align="center">
-  <img src="Images/Newsletter-Page-1.png" width="85%" alt="Newsletter Page 1">
+  <img src="Images/Newsletter-Page-1.jpg" width="85%" alt="Newsletter Page 1">
 </p>
 
 ### 📄 Page 2
 
-\<p align="center">   \<img src="newsletter page2.png" width="85%" alt="Newsletter Page 2"> \</p>
+<p align="center">
+  <img src="Images/Newsletter-Page-2.jpg" width="85%" alt="Newsletter Page 1">
+</p>
 
 ## 💡 Key Topics & Takeaways
 
