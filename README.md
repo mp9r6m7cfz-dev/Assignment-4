@@ -35,7 +35,7 @@ Explore the two pages of the newsletter below.
 
 ### 📄 Page 1
 
-\<p align="center">   \<img src="Images/Newsletter-Page-1.png" width="85%" alt="Newsletter Page 1"> \</p>
+\<p align="center">   \<img src="[Images/Newsletter-Page-1.png](https://github.com/mp9r6m7cfz-dev/Assignment-4/blob/58aa181cbcd3434c1f553a3efb483fd18e618a8f/newletters%20page1.jpg)" width="85%" alt="Newsletter Page 1"> \</p>
 
 ### 📄 Page 2
 
